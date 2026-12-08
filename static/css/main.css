@@ -16,11 +16,42 @@
 
 .top-section {
     position: relative;
-    padding: 10rem 0;
+    padding: 10rem 0 3rem;
     background-position: center;
     background-size: cover;
-    height: 25rem;
+    min-height: 25rem;
 }
+
+/* Headline link in the hero, pointing to #news. */
+.hero-news {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
+    margin-top: 1.5rem;
+    padding: 0.5rem 1.1rem;
+    border: 1px solid rgba(255, 255, 255, 0.45);
+    border-radius: 1.5rem;
+    color: #fff;
+    background: rgba(112, 30, 94, 0.55);
+    backdrop-filter: blur(4px);
+    font-size: 1rem;
+    font-weight: 500;
+    line-height: 1.5;
+    text-decoration: none;
+    transition: background-color 150ms ease, border-color 150ms ease;
+}
+
+.hero-news:hover, .hero-news:focus-visible {
+    color: #fff;
+    background: rgba(112, 30, 94, 0.85);
+    border-color: #fff;
+}
+
+.hero-news .bi { color: #ffd166; font-size: 1.1rem; }
+.hero-news strong { font-weight: 700; }
+.hero-news-short { display: none; }
+.hero-news-arrow { transition: transform 150ms ease; }
+.hero-news:hover .hero-news-arrow { transform: translateX(3px); }
 
 .top-section h2 {
     font-weight: 400;
@@ -110,9 +141,87 @@ section .main-body{
 }
 
 /* Research cards: venue, paper figure, concise overview, and resources. */
-section[id], .research-title {
+section[id], .research-title, .news-card {
     scroll-margin-top: 6rem;
 }
+
+/* News card at the top of the home section. */
+.news-card {
+    margin: 2rem 0 2.5rem;
+    padding: 1.75rem;
+    border: 1px solid #e8e2e7;
+    border-left: 5px solid var(--h-title-color);
+    border-radius: 1rem;
+    background: linear-gradient(120deg, #fff 60%, #fcf3f9);
+    box-shadow: 0 5px 20px rgba(43, 27, 39, 0.06);
+}
+
+.news-head { margin-bottom: 1.25rem; }
+
+.news-label {
+    display: inline-block;
+    padding: 0.3rem 0.75rem;
+    border-radius: 999px;
+    color: #fff;
+    background: var(--h-title-color);
+    font-size: 0.78rem;
+    font-weight: 700;
+    line-height: 1.5;
+}
+
+.news-label .bi { color: #ffd166; margin-right: 0.2rem; }
+
+.news-title {
+    margin: 0.75rem 0 0;
+    color: #29212b;
+    font-family: "Mulish", sans-serif;
+    font-size: 1.5rem;
+    font-weight: 700;
+    line-height: 1.4;
+}
+
+.news-stats {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1rem;
+    margin-bottom: 1.25rem;
+}
+
+.news-stat {
+    padding: 0.9rem 1rem;
+    border: 1px solid #eee3ec;
+    border-radius: 0.65rem;
+    background: #fff;
+}
+
+.news-stat strong {
+    display: block;
+    color: var(--h-title-color);
+    font-family: "Kanit", sans-serif;
+    font-size: 1.9rem;
+    font-weight: 400;
+    line-height: 1.2;
+}
+
+.news-stat span {
+    display: block;
+    margin-top: 0.3rem;
+    color: #665a69;
+    font-size: 0.88rem;
+    font-weight: 400;
+    line-height: 1.5;
+}
+
+.news-body {
+    color: #554b57;
+    font-size: 1rem;
+    font-weight: 400;
+    line-height: 1.75;
+}
+
+.news-body p { margin: 0 0 0.75rem; }
+.news-body p:last-child { margin-bottom: 0; }
+.news-body a { color: var(--h-title-color); font-weight: 700; }
 
 .research-list {
     display: grid;
@@ -257,4 +366,18 @@ a:focus-visible { outline: 3px solid #a46694; outline-offset: 4px; }
     .research-cover { min-height: 0; }
     .research-cover img { max-height: 300px; }
     #projects .container { padding-left: 1.25rem !important; padding-right: 1.25rem !important; }
+    .news-card { padding: 1.25rem; }
+    .news-title { font-size: 1.25rem; }
+    .news-stats { grid-template-columns: minmax(0, 1fr); gap: 0.6rem; }
+    .news-stat { padding: 0.65rem 0.85rem; }
+    .news-stat strong { font-size: 1.5rem; }
+    .news-stat span { margin-top: 0.15rem; }
+    .hero-news { font-size: 0.9rem; padding: 0.45rem 0.9rem; }
+}
+
+/* Keep the hero pill clear of the avatar, which overlaps the hero's bottom edge. */
+@media screen and (max-width: 991px) {
+    .top-section { padding: 7.5rem 0 6rem; }
+    .hero-news-long { display: none; }
+    .hero-news-short { display: inline; }
 }

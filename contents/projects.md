@@ -45,17 +45,18 @@
 <article class="research-card" aria-labelledby="project-kda">
   <div class="research-head">
     <span class="research-venue">MLSys 2026 · FlashInfer Contest</span>
+    <span class="research-tag">1st / 2nd / 3rd · Full-Agent track</span>
     <h3 class="research-title" id="project-kda">Kernel Design Agents (KDA)</h3>
   </div>
   <div class="research-body">
-    <a class="research-cover" href="https://github.com/mit-han-lab/kernel-design-agents" target="_blank" rel="noopener noreferrer" aria-label="Explore Kernel Design Agents (KDA)"><img src="static/assets/img/projects/kda.svg" alt="Kernel Design Agents workflow: implement, verify, profile, and optimize CUDA kernels with a shared knowledge base" width="640" height="360" loading="lazy"></a>
+    <a class="research-cover" href="https://github.com/NVlabs/kda" target="_blank" rel="noopener noreferrer" aria-label="Explore Kernel Design Agents (KDA)"><img src="static/assets/img/projects/kda.svg" alt="Kernel Design Agents workflow: implement, verify, profile, and optimize CUDA kernels with a shared knowledge base" width="640" height="360" loading="lazy"></a>
     <div class="research-description">
       <p>An agentic CUDA kernel optimization workflow that combines implementation, correctness checks, profiling feedback, and a kernel knowledge base.</p>
       <p>As part of <strong>HAN Lab Kernel Mafia</strong>, we ranked <strong>1st in Fused MoE</strong>, <strong>2nd in Sparse Attention (DSA)</strong>, and <strong>3rd in Gated Delta Net (GDN)</strong> in the Full-Agent track of the MLSys 2026 FlashInfer AI Kernel Generation Contest.</p>
     </div>
   </div>
   <div class="research-links">
-    <a href="https://github.com/mit-han-lab/kernel-design-agents" target="_blank" rel="noopener noreferrer">Code <span aria-hidden="true">↗</span></a>
+    <a href="https://github.com/NVlabs/kda" target="_blank" rel="noopener noreferrer">Code <span aria-hidden="true">↗</span></a>
     <a href="https://github.com/mit-han-lab/mlsys2026-flashinfer-contest" target="_blank" rel="noopener noreferrer">Contest Release <span aria-hidden="true">↗</span></a>
     <a href="https://mlsys26.flashinfer.ai/" target="_blank" rel="noopener noreferrer">Competition <span aria-hidden="true">↗</span></a>
   </div>

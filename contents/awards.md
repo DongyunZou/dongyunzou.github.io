@@ -1,3 +1,5 @@
+- **1st Place**, Serving Track, Muse Spark Open Kernel Challenge (OKC), 2026.
+- **1st Place** in Fused MoE, **2nd Place** in Sparse Attention (DSA) and **3rd Place** in Gated Delta Net (GDN), Full-Agent Track, MLSys 2026 FlashInfer AI Kernel Generation Contest (team HAN Lab Kernel Mafia), 2026.
 - Tsinghua University Comprehensive Excellence Scholarship, 2023.
 - Tsinghua University Comprehensive Excellence Scholarship, 2024.
 - Tsinghua University Comprehensive Excellence Scholarship, 2025.

@@ -77,6 +77,10 @@ Edit `contents/projects.md` to update the project cards. Each `research-card` co
 
 Store covers in `static/assets/img/projects/` and record their sources in `SOURCES.md` in that directory. Paper authors and venue information are included in the project cards; use `<sup>&#42;</sup>` for equal contribution. Humanize's GitHub stars badge updates through Shields.io rather than a fixed count.
 
+## Updating the headline
+
+The news card (`#news`) sits after the intro paragraph in `contents/home.md`, and the hero pill in `index.html` links to it. The pill has a long and a short text (`.hero-news-long` / `.hero-news-short`); the short one is shown below 992px so the avatar does not cover it. To retire a headline, delete the pill and the card; the award stays in `contents/awards.md`. Bump the `main.css?v=` query in `index.html` after changing styles.
+
 Preview locally with `python3 -m http.server 8765`, then open `http://localhost:8765`. The site is static and requires no build step.
 
 ## License
